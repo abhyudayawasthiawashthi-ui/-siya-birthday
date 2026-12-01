@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8dce9">
+<title>Happy Birthday, Siya! ✨</title>
+<style>
+:root{--ink:#59394f;--pink:#f7dce8;--rose:#d77da3;--cream:#fffaf6;--lav:#e9e1fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:linear-gradient(145deg,#fff9f4,#fce8f0 48%,#eee8ff);overflow-x:hidden}
+button{font:inherit}
+nav{position:fixed;z-index:10;top:12px;left:50%;transform:translateX(-50%);display:flex;gap:8px;align-items:center;padding:8px 12px;border:1px solid #ffffffb8;border-radius:30px;background:#fff9f0d9;backdrop-filter:blur(12px);box-shadow:0 8px 30px #9c6c8020;max-width:95%;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font:600 12px Arial,sans-serif;padding:7px 9px;border-radius:20px}
+nav a:hover{background:#f7dce8}
+.music{border:0;border-radius:20px;background:#80556f;color:white;padding:8px 12px;font:600 12px Arial,sans-serif;cursor:pointer}
+section{padding:95px 20px;min-height:80vh;display:flex;align-items:center;justify-content:center;position:relative}
+.hero{min-height:100vh;text-align:center;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;filter:blur(4px);opacity:.38;z-index:0}
+.hero:before{background:#f3c6dc;top:-110px;left:-100px}.hero:after{background:#d9cafa;right:-110px;bottom:-120px}
+.content{width:min(900px,100%);position:relative;z-index:1}
+.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#a66b8a}
+h1{font-size:clamp(52px,10vw,104px);line-height:.98;margin:18px 0;color:#784c68;font-weight:normal}
+h2{font-size:clamp(34px,6vw,54px);font-weight:normal;margin:0 0 16px}
+.script{font-style:italic;color:#bd7197}
+.subtitle{font:15px/1.8 Arial,sans-serif;max-width:570px;margin:20px auto;color:#76586b}
+.pill{display:inline-block;margin-top:18px;padding:12px 22px;border-radius:30px;background:#fff9f4;color:#8a5875;text-decoration:none;box-shadow:0 8px 24px #8d5a7020;font:600 13px Arial,sans-serif}
+.flower{position:absolute;font-size:clamp(25px,5vw,48px);animation:float 6s ease-in-out infinite;opacity:.8}
+.f1{left:9%;top:23%}.f2{right:12%;top:24%;animation-delay:1s}.f3{left:15%;bottom:15%;animation-delay:2s}.f4{right:14%;bottom:13%;animation-delay:3s}
+@keyframes float{50%{transform:translateY(-18px) rotate(10deg)}}
+.card{background:#fffaf6d9;border:1px solid #fff;box-shadow:0 18px 60px #9d6a8520;border-radius:28px;padding:clamp(25px,5vw,54px);backdrop-filter:blur(10px)}
+.note{font:16px/1.95 Arial,sans-serif;color:#74586b}
+.signature{font-style:italic;font-size:22px;color:#b56d91;margin-top:24px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.photo{aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:linear-gradient(145deg,#f7dce8,#e9e1fa);display:flex;align-items:center;justify-content:center;position:relative;border:1px solid #fff;box-shadow:0 10px 28px #9d6a851c}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo span{font:13px/1.6 Arial,sans-serif;text-align:center;padding:15px;color:#80556f}
+.photo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.hint{font:12px/1.7 Arial,sans-serif;color:#98788b;margin-top:15px}
+.wish{font:18px/2 Arial,sans-serif;color:#76586b;max-width:680px;margin:auto}
+.cake{font-size:100px;filter:drop-shadow(0 12px 12px #9b6a8528);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+footer{text-align:center;padding:35px 15px 55px;color:#96758a;font:12px Arial,sans-serif}
+@media(max-width:620px){nav{gap:0;padding:6px}nav a{font-size:10px;padding:7px 6px}.music{font-size:10px;padding:8px}.gallery{grid-template-columns:1fr 1fr}.photo:last-child{display:none}.note{font-size:14px}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#home">Home</a><a href="#letter">A little note</a><a href="#memories">Memories</a><a href="#surprise">Surprise</a>
+  <button class="music" id="musicBtn" type="button">♫ Play music</button>
+</nav>
+
+<section class="hero" id="home">
+  <span class="flower f1">🌸</span><span class="flower f2">🦋</span><span class="flower f3">🌷</span><span class="flower f4">✨</span>
+  <div class="content">
+    <div class="eyebrow">A little celebration made with love</div>
+    <h1>Happy Birthday,<br><span class="script">Siya!</span></h1>
+    <p class="subtitle">For Aakriti Maurya — may your day be filled with laughter, lovely surprises, and memories worth keeping forever.</p>
+    <a class="pill" href="#letter">Open your little surprise ↓</a>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="content card">
+    <div class="eyebrow">A note just for you</div>
+    <h2>To <span class="script">Siya</span>,</h2>
+    <p class="note">Life becomes a little more beautiful when we have people who make us smile without even trying. I'm grateful for all the memories, conversations and little moments.<br><br>I hope we make many more memories together. May your journey ahead be as beautiful as the happiness you bring to others.<br><br>May this new year of your life bring you countless reasons to smile, new adventures, and all the good things you deserve. Keep shining, keep smiling, and never stop being you.</p>
+    <div class="signature">With warm wishes,<br>Abhyudaya Awasthi ♡</div>
+  </div>
+</section>
+
+<section id="memories">
+  <div class="content">
+    <div class="eyebrow">Little moments, big memories</div>
+    <h2>Our <span class="script">memory lane</span></h2>
+    <p class="subtitle">Add your favourite pictures in the frames below. Choose a photo for each frame.</p>
+    <div class="gallery">
+      <label class="photo"><span>🌷<br>Our favourite memory<br><small>Tap to add a photo</small></span><input type="file" accept="image/*" aria-label="Add memory photo one"></label>
+      <label class="photo"><span>🦋<br>A moment to remember<br><small>Tap to add a photo</small></span><input type="file" accept="image/*" aria-label="Add memory photo two"></label>
+      <label class="photo"><span>✨<br>More memories to come<br><small>Tap to add a photo</small></span><input type="file" accept="image/*" aria-label="Add memory photo three"></label>
+    </div>
+    <p class="hint">Photo tip: for the published website, place your chosen pictures in the <b>assets</b> folder and follow the README instructions so everyone who opens the link can see them.</p>
+  </div>
+</section>
+
+<section id="surprise">
+  <div class="content card" style="text-align:center">
+    <div class="eyebrow">One more thing...</div>
+    <div class="cake">🎂</div>
+    <h2>Make a <span class="script">wish!</span></h2>
+    <p class="wish">May your days be colourful, your heart stay light, and your world always have a little extra magic. Here's to more laughter, more adventures, and many more beautiful memories.</p>
+    <p class="signature">Happy Birthday, Aakriti! 💗</p>
+    <button class="pill" id="confettiBtn" type="button" style="border:0;cursor:pointer">Send some birthday magic ✨</button>
+    <div id="confetti" aria-live="polite" style="font-size:25px;min-height:35px;margin-top:15px"></div>
+  </div>
+</section>
+<footer>Made with care by Abhyudaya Awasthi · For Siya, with birthday wishes 🌸</footer>
+
+<script>
+// Photo previews are local to the device. Add the image files to /assets for the published gallery.
+document.querySelectorAll('.photo input').forEach(input=>{
+  input.addEventListener('change',()=>{
+    const file=input.files && input.files[0]; if(!file) return;
+    const reader=new FileReader();
+    reader.onload=e=>{
+      const box=input.parentElement;
+      let img=box.querySelector('img');
+      if(!img){img=document.createElement('img');box.appendChild(img);}
+      img.src=e.target.result;
+      box.querySelector('span').style.display='none';
+    };
+    reader.readAsDataURL(file);
+  });
+});
+
+// Original, synthesized upbeat birthday tune. Browsers require a tap before audio can start.
+let audioCtx=null, timer=null, playing=false, step=0;
+const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,587.33,659.25,523.25,783.99,698.46,659.25,587.33];
+function playNote(freq,when,duration){
+  const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+  osc.type='sine'; osc.frequency.value=freq;
+  gain.gain.setValueAtTime(0.0001,when);
+  gain.gain.exponentialRampToValueAtTime(0.12,when+0.025);
+  gain.gain.exponentialRampToValueAtTime(0.0001,when+duration);
+  osc.connect(gain); gain.connect(audioCtx.destination);
+  osc.start(when); osc.stop(when+duration+0.03);
+}
+function startMusic(){
+  const beat=0.27;
+  timer=setInterval(()=>{
+    const now=audioCtx.currentTime;
+    playNote(notes[step%notes.length],now,0.22);
+    if(step%4===0) playNote(notes[step%notes.length]/2,now,0.38);
+    step++;
+  },beat*1000);
+  playing=true; document.getElementById('musicBtn').textContent='♫ Pause music';
+}
+function stopMusic(){clearInterval(timer);timer=null;playing=false;document.getElementById('musicBtn').textContent='♫ Play music';}
+document.getElementById('musicBtn').addEventListener('click',async()=>{
+  if(!audioCtx) audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==='suspended') await audioCtx.resume();
+  playing?stopMusic():startMusic();
+});
+document.getElementById('confettiBtn').addEventListener('click',()=>{
+  const bits=['🌸','🦋','✨','💗','🌷','🎉','⭐'];
+  document.getElementById('confetti').textContent=Array.from({length:18},()=>bits[Math.floor(Math.random()*bits.length)]).join(' ');
+});
+</script>
+</body>
+</html>
